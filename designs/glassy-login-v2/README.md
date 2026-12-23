@@ -1,30 +1,37 @@
-# Glassy Login Form V2
+# Glassy Login — REDRO UI Library
 
-A responsive glassmorphism authentication UI inspired by the supplied visual reference.
+A premium, responsive glassmorphism authentication concept built with plain HTML, CSS and JavaScript.
 
 ## Preview
 
-Open `index.html` in a browser. The demo uses plain HTML, CSS and JavaScript; no build step or package installation is required.
+Open `index.html` in a modern browser. No build tools, package manager or local server are required.
 
-## Included interactions
+## Experience
 
-- Login / sign-up mode switch
-- Password visibility toggle
-- Browser-native required, email and minimum-length validation
-- Remember-me checkbox
-- Demo password-reset message
-- Responsive split-panel layout
+- Layered translucent glass panel with reflective highlights and ambient lighting.
+- Animated background atmosphere, orbital lines and floating glass objects.
+- Subtle pointer-based 3D card tilt on devices with a fine pointer.
+- Sign-in, create-account and password-recovery interface states.
+- Accessible mode controls, password visibility toggle and inline field validation.
+- Password-strength feedback for account creation.
+- Demo Google sign-in affordance.
+- Responsive desktop and mobile layouts.
+- Reduced-motion preference support.
 
 ## Files
 
-- `index.html` — semantic markup and page structure
-- `style.css` — glassmorphism styling, geometric background and responsive layout
-- `script.js` — client-side demo interactions
+- `index.html` — page structure and semantic form controls.
+- `style.css` — glass surfaces, lighting, animation, layout and responsive rules.
+- `script.js` — mode switching, validation and interaction behavior.
 
-## Production note
+## Run locally
 
-This is a front-end demonstration only. It does not create accounts, authenticate users, store credentials or send password-reset emails. Connect a trusted authentication backend before production use. Never store plain-text passwords in browser storage.
+Open `index.html` directly. Google Fonts are loaded remotely; the system sans-serif fallback remains available offline.
 
-## License
+## Production integration
 
-This folder is part of the REDRO UI Library. Check the repository license and any third-party font terms before redistribution.
+This is a front-end UI demonstration. It does not authenticate users, create accounts, persist credentials, send reset emails or perform Google OAuth. Connect a trusted authentication provider and implement server-side validation, session handling, rate limiting and secure recovery flows before production. Never store plain-text passwords in browser storage.
+
+## Accessibility
+
+The interface includes visible focus treatment, labels, live status feedback, keyboard-operable controls and a reduced-motion mode.
