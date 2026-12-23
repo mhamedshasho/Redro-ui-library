@@ -24,8 +24,6 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: npm
-          cache-dependency-path: designs/glassy-login-v2/package.json
       - name: Install Glassy Login dependencies
         working-directory: designs/glassy-login-v2
         run: npm install
