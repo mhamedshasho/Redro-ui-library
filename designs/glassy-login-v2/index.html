@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09090c">
+  <meta name="description" content="Glassy Login Form V2 — a responsive glassmorphism authentication UI by REDRO UI Library.">
+  <title>Glassy Login Form V2 — REDRO UI Library</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="../../"> <span class="brand-mark">R</span> REDRO <span class="brand-muted">UI Library</span></a><a class="back-link" href="../../">← Back to library</a></header>
+  <main class="page-shell">
+    <div class="intro"><span class="eyebrow">AUTHENTICATION UI · V2</span><h1>Glassy login form</h1><p>A dark glassmorphism sign-in and account creation experience, with a split-panel layout and a geometric 3D-inspired background.</p></div>
+    <section class="scene" aria-label="Glassy authentication form preview">
+      <div class="geometry"></div>
+      <div class="glass-panel" id="authPanel">
+        <section class="form-side">
+          <div class="form-content">
+            <div class="form-heading"><span class="eyebrow small">WELCOME BACK</span><h2 id="formTitle">Login</h2><p id="formSubtitle">Enter your details to continue.</p></div>
+            <form id="authForm">
+              <label class="field"><span>Email address</span><input id="email" type="email" placeholder="you@example.com" autocomplete="email" required></label>
+              <label class="field"><span>Password</span><span class="password-wrap"><input id="password" type="password" placeholder="Enter your password" autocomplete="current-password" minlength="6" required><button class="reveal" type="button" id="togglePassword" aria-label="Show password">◉</button></span></label>
+              <label class="field name-field" id="nameField"><span>Your name</span><input id="name" type="text" placeholder="Your name" autocomplete="name"></label>
+              <div class="form-meta"><label class="remember"><input type="checkbox" id="remember"> <span>Remember me</span></label><button class="text-button" type="button" id="forgot">Forgot password?</button></div>
+              <button class="submit" type="submit" id="submitButton">Login <span>→</span></button>
+              <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+            </form>
+            <p class="switch-copy"><span id="switchText">Don't have an account?</span> <button type="button" class="text-button" id="switchMode">Sign up</button></p>
+          </div>
+        </section>
+        <section class="welcome-side">
+          <div class="welcome-content"><span class="welcome-kicker">YOUR SPACE STARTS HERE</span><h2 id="welcomeTitle">HELLO,<br>FRIEND!</h2><p id="welcomeCopy">Enter your personal details and start your journey with us.</p><button class="outline-button" type="button" id="welcomeAction">Create account <span>→</span></button></div>
+          <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        </section>
+      </div>
+      <div class="scene-caption"><span>GLASSMORPHISM</span><span>RESPONSIVE · HTML / CSS / JS</span></div>
+    </section>
+    <section class="details">
+      <div><span class="eyebrow">ABOUT THIS DESIGN</span><h2>One component. Two states.</h2><p>Switch between sign-in and sign-up without leaving the page. Password visibility, basic browser validation, remember-me control and responsive layout are included.</p></div>
+      <div class="detail-tags"><span>Vanilla HTML</span><span>Modern CSS</span><span>JavaScript</span><span>Responsive</span><span>Glassmorphism</span></div>
+    </section>
+    <section class="source-section">
+      <div><span class="eyebrow">REUSABLE SOURCE</span><h2>Take the code into your project.</h2><p>Source files are separated so you can edit the structure, styling and interactions independently.</p></div>
+      <div class="source-links"><a href="index.html">HTML file ↗</a><a href="style.css">CSS file ↗</a><a href="script.js">JavaScript file ↗</a><a href="README.md">Usage notes ↗</a></div>
+    </section>
+    <p class="demo-note">Demo only: this preview does not create accounts, authenticate users, or send password-reset emails. Connect the form to your own authentication service before production use.</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
