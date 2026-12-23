@@ -50,8 +50,7 @@
     <div class="section-head"><div><h2>Explore the collection</h2><p>Search by name, framework, category or use case.</p></div></div>
     <div class="toolbar">
       <div class="searchbox"><span class="search-icon">⌕</span><input id="search" type="search" placeholder="Search components, dashboards, React, Tailwind..." autocomplete="off"></div>
-      <select id="framework"><option value="">All frameworks</option><option>React</option><option>Next.js</option><option>Vue</option><option>Angular</option><option>HTML / CSS</option><option>Flutter</option><option>React Native</option><option>Multi-framework</option></select>
-      <select id="license"><option value="">Any license</option><option value="MIT">MIT (verify source)</option><option value="Open source">Open source</option></select>
+      <select id="framework"><option value="">All frameworks</option><option>React</option><option>Next.js</option><option>Vue</option><option>Svelte</option><option>Angular</option><option>HTML / CSS</option><option>Flutter</option><option>React Native</option><option>Multi-framework</option></select>
     </div>
     <div class="filters" id="filters">
       <button class="filter active" data-category="All">All resources</button>
@@ -70,7 +69,7 @@ const resources = [
  {name:"Preline UI",category:"Components",framework:"Multi-framework",desc:"A large library of ready-to-use Tailwind CSS components and plugins.",tags:["Tailwind CSS","HTML","JavaScript"],repo:"https://github.com/htmlstreamofficial/preline",demo:"https://preline.co/",icon:"P"},
  {name:"Material UI",category:"Design systems",framework:"React",desc:"Comprehensive React component library implementing Material Design.",tags:["React","Material Design","Theming"],repo:"https://github.com/mui/material-ui",demo:"https://mui.com/",icon:"M"},
  {name:"DaisyUI",category:"Components",framework:"Multi-framework",desc:"Semantic component classes for building interfaces with Tailwind CSS.",tags:["Tailwind CSS","Themes","CSS"],repo:"https://github.com/saadeghi/daisyui",demo:"https://daisyui.com/",icon:"d"},
- {name:"Bits UI",category:"Components",framework:"Vue",desc:"Headless, accessible components for building custom Svelte interfaces.",tags:["Headless","Accessible","Primitives"],repo:"https://github.com/bits-ui/bits-ui",demo:"https://bits-ui.com/",icon:"B"},
+ {name:"Bits UI",category:"Components",framework:"Svelte",desc:"Headless, accessible components for building custom Svelte interfaces.",tags:["Headless","Accessible","Primitives"],repo:"https://github.com/bits-ui/bits-ui",demo:"https://bits-ui.com/",icon:"B"},
  {name:"React Bits",category:"Animation",framework:"React",desc:"Animated and interactive React components for distinctive interfaces.",tags:["React","Animation","Effects"],repo:"https://github.com/DavidHDev/react-bits",demo:"https://reactbits.dev/",icon:"RB"},
  {name:"TailAdmin",category:"Dashboards",framework:"React",desc:"Free admin dashboard template with practical layouts and UI patterns.",tags:["Admin","Tailwind CSS","Dashboard"],repo:"https://github.com/TailAdmin/free-react-tailwind-admin-dashboard",demo:"https://tailadmin.com/",icon:"TA"},
  {name:"CoreUI React",category:"Dashboards",framework:"React",desc:"Open-source admin template and component library for React apps.",tags:["Admin","Bootstrap","Charts"],repo:"https://github.com/coreui/coreui-free-react-admin-template",demo:"https://coreui.io/react/",icon:"C"},
@@ -90,7 +89,7 @@ const resources = [
  {name:"Awesome Shadcn UI",category:"Inspiration",framework:"Multi-framework",desc:"Curated directory of projects, blocks, tools and resources around shadcn/ui.",tags:["Directory","Discovery","Community"],repo:"https://github.com/birobirobiro/awesome-shadcn-ui",demo:"https://github.com/birobirobiro/awesome-shadcn-ui",icon:"★"},
  {name:"Awesome Design MD",category:"Inspiration",framework:"Multi-framework",desc:"Collection of design references, systems and resources for product builders.",tags:["Design","References","Collection"],repo:"https://github.com/VoltAgent/awesome-design-md",demo:"https://github.com/VoltAgent/awesome-design-md",icon:"✳"}
 ];
-const cards=document.getElementById('cards'),search=document.getElementById('search'),framework=document.getElementById('framework'),license=document.getElementById('license'),empty=document.getElementById('empty');
+const cards=document.getElementById('cards'),search=document.getElementById('search'),framework=document.getElementById('framework'),empty=document.getElementById('empty');
 let category='All';
 function render(){
  const q=search.value.trim().toLowerCase();
@@ -100,7 +99,7 @@ function render(){
  document.getElementById('totalCount').textContent=resources.length+'+';
 }
 document.querySelectorAll('.filter').forEach(b=>b.addEventListener('click',()=>{document.querySelector('.filter.active').classList.remove('active');b.classList.add('active');category=b.dataset.category;render()}));
-search.addEventListener('input',render);framework.addEventListener('change',render);license.addEventListener('change',render);
+search.addEventListener('input',render);framework.addEventListener('change',render);
 document.getElementById('year').textContent=new Date().getFullYear();render();
 </script>
 </body></html>
