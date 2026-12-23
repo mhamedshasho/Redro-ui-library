@@ -1,37 +1,32 @@
 # Glassy Login — REDRO UI Library
 
-A premium, responsive glassmorphism authentication concept built with plain HTML, CSS and JavaScript.
+React implementation of the original Glassy Login V2. The original visual direction, glass surfaces, split layout, typography and responsive behavior are preserved.
 
-## Preview
-
-Open `index.html` in a modern browser. No build tools, package manager or local server are required.
-
-## Experience
-
-- Layered translucent glass panel with reflective highlights and ambient lighting.
-- Animated background atmosphere, orbital lines and floating glass objects.
-- Subtle pointer-based 3D card tilt on devices with a fine pointer.
-- Sign-in, create-account and password-recovery interface states.
-- Accessible mode controls, password visibility toggle and inline field validation.
-- Password-strength feedback for account creation.
-- Demo Google sign-in affordance.
-- Responsive desktop and mobile layouts.
-- Reduced-motion preference support.
-
-## Files
-
-- `index.html` — page structure and semantic form controls.
-- `style.css` — glass surfaces, lighting, animation, layout and responsive rules.
-- `script.js` — mode switching, validation and interaction behavior.
+## Stack
+- React + Vite
+- Radix UI Checkbox primitive
+- Framer Motion
+- Lucide React
+- Original glassmorphism stylesheet
 
 ## Run locally
+```bash
+npm install
+npm run dev
+```
 
-Open `index.html` directly. Google Fonts are loaded remotely; the system sans-serif fallback remains available offline.
+## Build
+```bash
+npm run build
+npm run preview
+```
+Production files are generated in `dist/`.
 
-## Production integration
+## Features
+- Sign in, account creation and password recovery states
+- Inline validation and password-strength feedback
+- Password visibility and remember-me checkbox
+- Responsive layout and reduced-motion support
 
-This is a front-end UI demonstration. It does not authenticate users, create accounts, persist credentials, send reset emails or perform Google OAuth. Connect a trusted authentication provider and implement server-side validation, session handling, rate limiting and secure recovery flows before production. Never store plain-text passwords in browser storage.
-
-## Accessibility
-
-The interface includes visible focus treatment, labels, live status feedback, keyboard-operable controls and a reduced-motion mode.
+## Authentication
+Front-end demonstration only. It does not authenticate users, create accounts, send recovery emails or perform Google OAuth. Connect a trusted authentication provider before production use.
